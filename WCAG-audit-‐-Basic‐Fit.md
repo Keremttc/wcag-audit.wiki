@@ -39,7 +39,7 @@
 
 Basic-Fit heeft een onduidelijke keyboard tab functie naar mijn mening. Het heeft bijvoorbeeld geen skip link. Het heeft ook geen focus ring. 
 
-Basic-Fit heeft geen toegankelijke screen reader. De functie verteld heel weinig en niet de gehele pagina. Enorm slecht als je blind bent bijvoorbeeld.
+Basic-Fit heeft geen toegankelijke screen reader. De functie verteld niet alles.
 
 De Basic-Fit heeft paar kleine contrast fouten zoals in de footer is er een knop met wit op oranje. 
 
